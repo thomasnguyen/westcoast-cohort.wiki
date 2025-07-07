@@ -20,11 +20,6 @@
 2. **Git Troubleshooting**: https://dangitgit.com/en
 
 
-
-## 📖 Wiki Pages
-[TODO] How we work and why
-[TODO] Code Review Guide - Our review process
-[TODO] Weekly team sync summaries
 ---
 
 **🎯 Goal**: Build something amazing in 6 weeks while learning, growing, and having fun as a team!
